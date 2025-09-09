@@ -1,0 +1,9 @@
+services:
+  script-runner:
+    build: .
+    container_name: script-runner
+    volumes:
+      - ./data:/app/data         
+      - ./ventes.db:/app/ventes.db  
+      - ./output:/app/output
+    command: python analyze_data.py  
